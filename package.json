@@ -1,0 +1,28 @@
+{
+  "name": "myopenclaw",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "link": "bun link",
+    "start": "bun run index.ts"
+  },
+  "bin": {
+    "myopenclaw": "./index.ts",
+    "mycodeclaw": "./index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@clack/core": "^1.4.3",
+    "@clack/prompts": "^1.7.0",
+    "@types/node": "^26.1.0",
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "figlet": "^1.11.0"
+  }
+}
